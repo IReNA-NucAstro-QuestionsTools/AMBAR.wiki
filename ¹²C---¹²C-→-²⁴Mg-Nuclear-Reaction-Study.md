@@ -21,7 +21,9 @@
 ---
 
 ## Procedure
-To study the ¹²C + ¹²C → ²⁴Mg reaction, we used the FRESCO code [ref] to first analyze the elastic scattering channel, without including any excited states. This was done to evaluate whether the São Paulo Potential (SPP) [ref] provides an adequate description of the real part of the interaction for this system.
+***
+### Elastic Scattering
+To study the ¹²C + ¹²C → ²⁴Mg reaction, we used the FRESCO code [1] to first analyze the elastic scattering channel (Fig. 1), without including any excited states. This was done to evaluate whether the São Paulo Potential (SPP) [2] provides an adequate description of the real part of the interaction for this system.
 
 Next, we introduced an internal imaginary Wood-Saxon potential (WSP)[ref] to account for fusion. We used standard parameters:
 V = 50 MeV, r = 1.0 fm, and a = 0.20 fm, while retaining the real part of the SPP.
@@ -30,9 +32,29 @@ After establishing this baseline, we gradually included excited states for both 
 
 In this final stage, we kept the internal WSP and added the imaginary part of the SPP to model surface-level reaction mechanisms, such as inelastic scattering.
 
----
 
-## Results
-![Preliminar](/plots/test.png)
+### Fusion Analysis
+Initially, we performed a single-channel calculation including only the ground state of both the projectile and the target. This allowed us to establish a reference fusion cross-section based solely on the absorption produced by the imaginary potential, without the influence of couplings. In this configuration, the real part of the interaction was given by the São Paulo Potential (SPP) [2], and the imaginary part consisted of a surface-type component (shape = 9), intended to simulate long-range absorptive processes. 
+
+Next, we introduced couplings to the first and third excited states of ¹²C (2+ at 4.439 MeV and 3− at 9.641 MeV), for both the projectile and the target. These states were chosen due to their collective nature and known strong coupling in heavy-ion systems. In this coupled-channel configuration, the same real and imaginary potentials were used. The total reaction cross-section σR​ obtained from the S-matrix includes all absorption mechanisms. As the energy is very low, this allow us to conclude that the total reaction is the fusion cross-section.
+
+<img width="792" height="612" alt="fusion" src="https://github.com/user-attachments/assets/7cabf8da-618e-41de-b4c4-928d869ccc42" />
+
+***
+
 
 ## Repository Structure
+
+
+
+## References
+[1] Thompson, I. J. Coupled reaction channels calculations in nuclear physics. Computer Physics. Reports, v. 7, n. 4, p. 167–212, abr. 1988.
+
+[2] CHAMON, L. C. et al. Toward a global description of the nucleus-nucleus interaction. Phys. Rev. C, v. 66, p. 014610, 2002.
+
+[ ] Jiang, C. L. et al. Reaction rate for carbon burning in massive stars. PRC 97, 012801, 2018.
+
+***
+
+
+***
