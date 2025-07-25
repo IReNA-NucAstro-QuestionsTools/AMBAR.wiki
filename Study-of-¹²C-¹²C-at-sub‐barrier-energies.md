@@ -21,9 +21,9 @@
 ---
 ## Introduction
 
-The fusion of two nuclei forming a compound nucleus is of paramount importance to the stellar nucleosynthesis and evolution of massive stars. In particular, the 12C+12C reaction, taking place at low energies (∼ 1–3 MeV), has a determining role during the stellar carbon burning phase [5,6].
+The fusion of two nuclei forming a compound nucleus is of paramount importance to the stellar nucleosynthesis and evolution of massive stars. In particular, the 12C+12C reaction, taking place at low energies (∼ 1–3 MeV), has a determining role during the stellar carbon burning phase [1,2].
 
-When a massive star has exhausted its supply of hydrogen and helium, it contracts under gravitational pressure, leading to an increase in temperature. At these elevated temperatures, the ashes of helium burning (i.e., 12C) can ignite and initiate the so-called carbon burning phase. The 12C + 12C fusion reaction is an important route for the production of elements with mass A $\ge$ 20, and it also influences the subsequent nucleosynthesis processes via slow and rapid neutron-capture reactions[7]
+When a massive star has exhausted its supply of hydrogen and helium, it contracts under gravitational pressure, leading to an increase in temperature. At these elevated temperatures, the ashes of helium burning (i.e., 12C) can ignite and initiate the so-called carbon burning phase. The 12C + 12C fusion reaction is an important route for the production of elements with mass A $\ge$ 20, and it also influences the subsequent nucleosynthesis processes via slow and rapid neutron-capture reactions[3]
 
 For quiescent carbon burning in massive stars, the Gamow window is so low that no experimental data exist in this energy regime. Phenomenological extrapolations or model calculations are, therefore, needed in order to obtain the astrophysical reaction rate of the $^{12}C + ^{12}C$ reaction. 
 
@@ -39,7 +39,7 @@ The $^{12}C + ^{12}C$ system is a symmetric heavy-ion reaction between two spin-
 ## Procedure and Results
 
 ### Elastic Scattering
-To study the ¹²C + ¹²C → ²⁴Mg reaction, the FRESCO code was implemented [1]. Starting the analysis for the elastic scattering channel (Fig. 1), without including any excited states. This was done to evaluate whether the São Paulo Potential (SPP) [2] provides an adequate description of the real part of the interaction for this system. The real part of the interaction was constructed using the SPP with normalization factors N<sub>r</sub> = 1.0 and N<sub>i</sub> = 0.78 for the imaginary part. These values have been shown to systematically describe several heavy-ion systems across a wide energy range.
+To study the ¹²C + ¹²C → ²⁴Mg reaction, the FRESCO code was implemented [4]. Starting the analysis for the elastic scattering channel (Fig. 1), without including any excited states. This was done to evaluate whether the São Paulo Potential (SPP) [5] provides an adequate description of the real part of the interaction for this system. The real part of the interaction was constructed using the SPP with normalization factors N<sub>r</sub> = 1.0 and N<sub>i</sub> = 0.78 for the imaginary part. These values have been shown to systematically describe several heavy-ion systems across a wide energy range.
 
 After establishing this baseline, we gradually included excited states for both the projectile and the target that as shown in the Figure 1, up to the third excited state. Additional couplings to higher-lying states were not considered due to the low kinetic energy available in the studied energy range.
 
@@ -54,7 +54,7 @@ After establishing this baseline, we gradually included excited states for both 
 Initially, a single-channel calculation were performed, including the ground state of both the projectile and the target (Figure 3, dashed green line). This allowed us to establish as a reference of fusion cross-section based solely on the absorption produced by the imaginary potential, without the influence of couplings. In this configuration, the real part of the interaction was given by the São Paulo Potential (SPP) [2], and the imaginary part we by an internal imaginary Wood-Saxon potential (WSP) to account for fusion. We used standard parameters:
 V = 50 MeV, r = 1.0 fm, and a = 0.20 fm
 
-Next, we introduced couplings to the first and third excited states of ¹²C (2+ at 4.439 MeV, 0+ at 7.654 and 3− at 9.641 MeV), for both the projectile and the target (Fig. 3, red line). These states were chosen due to their collective nature and known strong coupling in heavy-ion systems. In this coupled-channel configuration, the same real and imaginary potentials were used. The inclusion of channel couplings led to a significant increase in the fusion cross section, as shown by the red curve in the figure. This model partially reproduces the enhancement observed in the experimental data reported by Jiang et al. (2018) [4], particularly at sub-barrier energies. However, the theoretical calculation is still unable to describe the resonance structures present in the data.
+Next, we introduced couplings to the first and third excited states of ¹²C (2+ at 4.439 MeV, 0+ at 7.654 and 3− at 9.641 MeV), for both the projectile and the target (Fig. 3, red line). These states were chosen due to their collective nature and known strong coupling in heavy-ion systems. In this coupled-channel configuration, the same real and imaginary potentials were used. The inclusion of channel couplings led to a significant increase in the fusion cross section, as shown by the red curve in the figure. This model partially reproduces the enhancement observed in the experimental data reported by Jiang et al. (2018) [6], particularly at sub-barrier energies. However, the theoretical calculation is still unable to describe the resonance structures present in the data.
 
 
 <div align="center">
@@ -74,20 +74,22 @@ The fusion cross section calculated in Figure 3 shows that the inclusion of exci
 
 
 ## References
+[1] C.A. Barnes, S. Trentalange, S.C. Wu, Treatise on Heavy-Ion Science, vol. 6 (Plenum, New York, 1985), p. 3, Nuclear Astrophysics(edited by D. A. Bromley)
 
-[1] Thompson, I. J. Coupled reaction channels calculations in nuclear physics. Computer Physics. Reports, v. 7, n. 4, p. 167–212, 1988.
+[2] M.E. Bennett et al., Mon. Not. R. Astron. Soc. 420, 3047 (2012)
 
-[2] Chamon, L. C. et al. Toward a global description of the nucleus-nucleus interaction. Phys. Rev. C, v. 66, p. 014610, 2002.
+[3] M. E. Bennett et al., in Nuclear Physics in Astrophysics IV,special issue of J. Phys.: Conf. Ser. 202, 012023 (2010).
 
-[3] R. D. Woods and D. S. Saxon, Diffuse Surface Optical Model for Nucleon-Nuclei Scattering, Phys. Rev. 95, 577, 1954.
+[4] Thompson, I. J. Coupled reaction channels calculations in nuclear physics. Computer Physics. Reports, v. 7, n. 4, p. 167–212, 1988.
 
-[4] Jiang, C. L. et al. Reaction rate for carbon burning in massive stars. PRC 97, 012801, 2018.
+[5] Chamon, L. C. et al. Toward a global description of the nucleus-nucleus interaction. Phys. Rev. C, v. 66, p. 014610, 2002.
 
-[5] C.A. Barnes, S. Trentalange, S.C. Wu, Treatise on Heavy-Ion Science, vol. 6 (Plenum, New York, 1985), p. 3, Nuclear Astrophysics(edited by D. A. Bromley)
+[6] Jiang, C. L. et al. Reaction rate for carbon burning in massive stars. PRC 97, 012801, 2018.
 
-[6] M.E. Bennett et al., Mon. Not. R. Astron. Soc. 420, 3047 (2012)
+[7] R. D. Woods and D. S. Saxon, Diffuse Surface Optical Model for Nucleon-Nuclei Scattering, Phys. Rev. 95, 577, 1954.
 
-[7] M. E. Bennett et al., in Nuclear Physics in Astrophysics IV,special issue of J. Phys.: Conf. Ser. 202, 012023 (2010).
+
+
 ***
 
 
