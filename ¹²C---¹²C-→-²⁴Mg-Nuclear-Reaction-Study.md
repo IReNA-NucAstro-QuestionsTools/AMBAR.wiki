@@ -48,7 +48,7 @@ After establishing this baseline, we gradually included excited states for both 
 <div align="center">
   <img width="572" height="459" alt="elastic" src="https://github.com/user-attachments/assets/c085d990-c775-4f3b-8431-2678996a9861" />
   <br>
-  <sub>Figure 2: Calculated angular distribution compared with the experimental data from Hamada et al. (2012). The black line corresponds to calculations including only the ground state, while the dashed blue line includes couplings to the excited states shown in Figure 1..</sub>
+  <sub>Figure 2: Calculated angular distribution compared with the experimental data from Hamada et al. (2012). The black line corresponds to calculations including only the ground state, while the dashed blue line includes couplings to the excited states shown in Figure 1. Error bars were not available in the EXFOR database.</sub>
 </div>
 
 ### Fusion Analysis
