@@ -1,7 +1,7 @@
 ## Elastic Scattering: Input Without Couplings
 
 This input corresponds to the angular distribution calculation considering only the elastic channel, without any coupling to excited states.
-
+```
 12C+12C - elastic scattering
 0.03    30.0    0.30 
   0.100.-1.000  F
@@ -21,11 +21,11 @@ This input corresponds to the angular distribution calculation considering only 
 
 
 1.0          100   10.0   
-
+```
 ## Elastic Scattering: Input With Excited State Couplings
 
 This input includes couplings to the first few excited states of both the projectile and the target to account for inelastic contributions to the angular distribution.
-
+```
 12C+12C - elastic scattering
 0.03    30.0    0.30 
   0.100.-1.000  F
@@ -53,8 +53,9 @@ This input includes couplings to the first few excited states of both the projec
 0
    0   1   1
 21.0
-
+```
 ## Fusion
+```
 12C+12C                                                                    
 NAMELIST
  &FRESCO  hcm=0.020 rmatch=25.000 rintp=0.02
@@ -120,3 +121,4 @@ NAMELIST
  &overlap /   ! END OF DEFINING OVERLAPS
  
  &coupling /
+```
