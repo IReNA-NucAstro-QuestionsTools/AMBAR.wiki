@@ -48,7 +48,7 @@ After establishing this baseline, we gradually included excited states for both 
 <div align="center">
   <img width="572" height="459" alt="elastic" src="https://github.com/user-attachments/assets/c085d990-c775-4f3b-8431-2678996a9861" />
   <br>
-  <sub>Figure 2: Excited states of <sup>12</sup>C used in the calculation.</sub>
+  <sub>Figure 2: Calculated angular distribution compared with the experimental data from Hamada et al. (2012). The black line corresponds to calculations including only the ground state, while the dashed blue line includes couplings to the excited states shown in Figure 1..</sub>
 </div>
 
 ### Fusion Analysis
@@ -60,7 +60,7 @@ Next, we introduced couplings to the first and third excited states of ¹²C (2+
 <div align="center">
   <img width="792" height="612" alt="fusion" src="https://github.com/user-attachments/assets/8e6805a4-83b3-4d3e-8496-beb64326ae87" />
   <br>
-  <sub>Figure 3: Excited states of <sup>12</sup>C used in the calculation.</sub>
+  <sub>Figure 3: Calculated fusion cross section compared with experimental data from Jiang et al. (2018). The dashed green line represents calculations considering only the ground state, while the solid red line includes couplings to the excited states shown in Figure 1 </sub>
 </div>
 
 
@@ -80,6 +80,7 @@ Next, we introduced couplings to the first and third excited states of ¹²C (2+
 [4] Jiang, C. L. et al. Reaction rate for carbon burning in massive stars. PRC 97, 012801, 2018.
 
 [5] C.A. Barnes, S. Trentalange, S.C. Wu, Treatise on Heavy-Ion Science, vol. 6 (Plenum, New York, 1985), p. 3, Nuclear Astrophysics(edited by D. A. Bromley)
+
 [6] M.E. Bennett et al., Mon. Not. R. Astron. Soc. 420, 3047 (2012)
 
 [7] M. E. Bennett et al., in Nuclear Physics in Astrophysics IV,special issue of J. Phys.: Conf. Ser. 202, 012023 (2010).
