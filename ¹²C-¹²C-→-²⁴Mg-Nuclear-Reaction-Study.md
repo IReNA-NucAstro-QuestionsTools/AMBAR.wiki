@@ -51,9 +51,9 @@ After establishing this baseline, we gradually included excited states for both 
 </div>
 
 ### Fusion Analysis
-Initially, we performed a single-channel calculation including only the ground state of both the projectile and the target (Fig. 2, green line). This allowed us to establish a reference fusion cross-section based solely on the absorption produced by the imaginary potential, without the influence of couplings. In this configuration, the real part of the interaction was given by the São Paulo Potential (SPP) [2], and the imaginary part consisted of a surface-type component, intended to simulate long-range absorptive processes. 
+Initially, we performed a single-channel calculation including only the ground state of both the projectile and the target (Fig. 3, dashed green line). This allowed us to establish a reference fusion cross-section based solely on the absorption produced by the imaginary potential, without the influence of couplings. In this configuration, the real part of the interaction was given by the São Paulo Potential (SPP) [2], and the imaginary part consisted of a surface-type component, intended to simulate long-range absorptive processes. 
 
-Next, we introduced couplings to the first and third excited states of ¹²C (2+ at 4.439 MeV and 3− at 9.641 MeV), for both the projectile and the target (Fig. 2, red line). These states were chosen due to their collective nature and known strong coupling in heavy-ion systems. In this coupled-channel configuration, the same real and imaginary potentials were used. The inclusion of channel couplings led to a significant increase in the fusion cross section, as shown by the red curve in the figure. This model partially reproduces the enhancement observed in the experimental data reported by Jiang et al. (2018) [4], particularly at sub-barrier energies. However, the theoretical calculation is still unable to describe the resonance structures present in the data.
+Next, we introduced couplings to the first and third excited states of ¹²C (2+ at 4.439 MeV, 0+ at 7.654 and 3− at 9.641 MeV), for both the projectile and the target (Fig. 3, red line). These states were chosen due to their collective nature and known strong coupling in heavy-ion systems. In this coupled-channel configuration, the same real and imaginary potentials were used. The inclusion of channel couplings led to a significant increase in the fusion cross section, as shown by the red curve in the figure. This model partially reproduces the enhancement observed in the experimental data reported by Jiang et al. (2018) [4], particularly at sub-barrier energies. However, the theoretical calculation is still unable to describe the resonance structures present in the data.
 
 
 <div align="center">
@@ -68,6 +68,8 @@ Next, we introduced couplings to the first and third excited states of ¹²C (2+
 ## Conclusions
 ---
 Figure 2 shows that the São Paulo Potential (SPP) provides a good description of the shape of the angular distribution. Including couplings to excited states does not appear to significantly improve the agreement with the experimental data. Further calculations varying the normalization parameters N<sub>r</sub> and N<sub>i</sub> could lead to a better description of the elastic channel.
+
+The fusion cross section calculated in Figure 3 shows that the inclusion of excited states contributes to the total integrated fusion cross section. However, the theoretical calculation is still unable to reproduce the resonance structures observed in the experimental data. Further parameter adjustments and the inclusion of more sophisticated reaction mechanisms may lead to a better description of the data.
 
 
 ## References
