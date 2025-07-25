@@ -38,9 +38,8 @@ Initially, we performed a single-channel calculation including only the ground s
 
 Next, we introduced couplings to the first and third excited states of ¹²C (2+ at 4.439 MeV and 3− at 9.641 MeV), for both the projectile and the target (Fig. 2, red line). These states were chosen due to their collective nature and known strong coupling in heavy-ion systems. In this coupled-channel configuration, the same real and imaginary potentials were used. The inclusion of channel couplings led to a significant increase in the fusion cross section, as shown by the red curve in the figure. This model partially reproduces the enhancement observed in the experimental data reported by Jiang et al. (2018) [4], particularly at sub-barrier energies. However, the theoretical calculation is still unable to describe the resonance structures present in the data.
 
+<img width="792" height="612" alt="fusion" src="https://github.com/user-attachments/assets/8e6805a4-83b3-4d3e-8496-beb64326ae87" />
 
-<img width="792" height="612" alt="fusion" src="https://github.com/user-attachments/assets/23f00046-ed76-4ba3-955d-d49f9573d2f3" />
-***
 
 
 ## Repository Structure
