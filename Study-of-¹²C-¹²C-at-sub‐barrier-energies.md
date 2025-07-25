@@ -69,7 +69,7 @@ Next, we introduced couplings to the first and third excited states of ¹²C (2+
 ---
 Figure 2 shows that the São Paulo Potential (SPP) provides a good description of the shape of the angular distribution. The coupled channel calculations shown a good agreement with the experimental data. Including couplings to excited states does not appear to significantly improve the agreement with the experimental data. Further calculations varying the normalization parameters N<sub>r</sub> and N<sub>i</sub> could lead to a better description of the elastic channel.
 
-The fusion cross section calculated in Figure 3 shows that the inclusion of excited states contributes to the total integrated fusion cross section. However, the theoretical calculation is still unable to reproduce the resonance structures observed in the experimental data. Further parameter adjustments and the inclusion of more sophisticated reaction mechanisms may lead to a better description of the data.
+The fusion cross section calculated in Figure 3 shows that the inclusion of excited states contributes to the total integrated fusion cross section. Other reaction mechanisms possibly contribute to the total cross section. However, the theoretical calculation is still unable to reproduce the resonance structures observed in the experimental data. Further parameter adjustments and the inclusion of more sophisticated reaction mechanisms may lead to a better description of the data.
 
 
 ## References
