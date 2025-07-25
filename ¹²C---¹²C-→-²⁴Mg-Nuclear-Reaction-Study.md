@@ -31,8 +31,7 @@ V = 50 MeV, r = 1.0 fm, and a = 0.20 fm, while retaining the real part of the SP
 After establishing this baseline, we gradually included excited states for both the projectile and the target, up to the third excited state. Due to the low cross sections observed for inelastic channels within the studied energy range, we did not consider additional couplings to higher-lying states. In this final stage, we kept the internal WSP and added the imaginary part of the SPP to model surface-level reaction mechanisms, such as inelastic scattering.
 
 
-<img width="572" height="459" alt="elastic" src="https://github.com/user-attachments/assets/f1f354bb-f88c-4c92-94e9-809220fba5fc" />
-
+<img width="1204" height="930" alt="Captura de tela de 2025-07-24 21-20-38" src="https://github.com/user-attachments/assets/45528c01-19ab-4e2f-ad2a-3d3a4bbe5b1c" />
 
 ### Fusion Analysis
 Initially, we performed a single-channel calculation including only the ground state of both the projectile and the target (Fig. 2, green line). This allowed us to establish a reference fusion cross-section based solely on the absorption produced by the imaginary potential, without the influence of couplings. In this configuration, the real part of the interaction was given by the São Paulo Potential (SPP) [2], and the imaginary part consisted of a surface-type component, intended to simulate long-range absorptive processes. 
