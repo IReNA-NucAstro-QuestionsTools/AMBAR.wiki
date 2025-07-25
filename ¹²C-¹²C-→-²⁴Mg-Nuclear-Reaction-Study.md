@@ -46,8 +46,7 @@ V = 50 MeV, r = 1.0 fm, and a = 0.20 fm, while retaining the real part of the SP
 
 After establishing this baseline, we gradually included excited states for both the projectile and the target, up to the third excited state. Due to the low cross sections observed for inelastic channels within the studied energy range, we did not consider additional couplings to higher-lying states. In this final stage, we kept the internal WSP and added the imaginary part of the SPP to model surface-level reaction mechanisms, such as inelastic scattering.
 
-## Conclusions
----
+
 
 <div align="center">
   <img width="572" height="459" alt="elastic" src="https://github.com/user-attachments/assets/c085d990-c775-4f3b-8431-2678996a9861" />
@@ -70,7 +69,8 @@ Next, we introduced couplings to the first and third excited states of ¹²C (2+
 
 
 ---
-
+## Conclusions
+---
 
 
 ## References
