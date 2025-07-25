@@ -27,7 +27,7 @@ When a massive star has exhausted its supply of hydrogen and helium, it contract
 
 For quiescent carbon burning in massive stars, the Gamow window is so low that no experimental data exist in this energy regime. Phenomenological extrapolations or model calculations are, therefore, needed in order to obtain the astrophysical reaction rate of the $^{12}C + ^{12}C$ reaction. 
 
-The $^{12}C + ^{12}C$ system is a symmetric heavy-ion reaction between two spin-zero nuclei, each with six protons and six neutrons. The Coulomb barrier for this system in the center-of-mass frame is approximately 5.8 MeV, which is well above the energies of astrophysical interest. As a result, measurements in the Gamow window are extremely challenging, and theoretical models are essential to extrapolate the reaction rates. The $^{12}$C nucleus has many excited states, but due to the low kinetic energy available in astrophysical processes, the calculations in this work only consider excitations up to the third excited state.
+The $^{12}C + ^{12}C$ system is a symmetric heavy-ion reaction between two spin-zero nuclei, each with six protons and six neutrons. The Coulomb barrier for this system in the center-of-mass frame is approximately 5.8 MeV, which is well above the energies of astrophysical interest. As a result, measurements in the Gamow window are extremely challenging, and theoretical models are essential to extrapolate the reaction rates. The ¹²C nucleus has many excited states, but due to the low kinetic energy available in astrophysical processes, the calculations in this work only consider excitations up to the third excited state.
 <div align="center">
   <img src="https://github.com/user-attachments/assets/87d67d23-4de1-4a47-9669-6d0068bd6771" width="300"/>
   <br>
@@ -39,13 +39,9 @@ The $^{12}C + ^{12}C$ system is a symmetric heavy-ion reaction between two spin-
 ## Procedure and Results
 
 ### Elastic Scattering
-To study the ¹²C + ¹²C → ²⁴Mg reaction, we used the FRESCO code [1] to first analyze the elastic scattering channel (Fig. 1), without including any excited states. This was done to evaluate whether the São Paulo Potential (SPP) [2] provides an adequate description of the real part of the interaction for this system.
+To study the ¹²C + ¹²C → ²⁴Mg reaction, we used the FRESCO code [1] to first analyze the elastic scattering channel (Fig. 1), without including any excited states. This was done to evaluate whether the São Paulo Potential (SPP) [2] provides an adequate description of the real part of the interaction for this system. The real part of the interaction was constructed using the SPP with normalization factors N<sub>r</sub> = 1.0 and N<sub>i</sub> = 0.78 for the imaginary part. These values have been shown to systematically describe several heavy-ion systems across a wide energy range.
 
-Next, we introduced an internal imaginary Wood-Saxon potential (WSP)[ref] to account for fusion. We used standard parameters:
-V = 50 MeV, r = 1.0 fm, and a = 0.20 fm, while retaining the real part of the SPP.
-
-After establishing this baseline, we gradually included excited states for both the projectile and the target, up to the third excited state. Due to the low cross sections observed for inelastic channels within the studied energy range, we did not consider additional couplings to higher-lying states. In this final stage, we kept the internal WSP and added the imaginary part of the SPP to model surface-level reaction mechanisms, such as inelastic scattering.
-
+After establishing this baseline, we gradually included excited states for both the projectile and the target, up to the third excited state. Additional couplings to higher-lying states were not considered due to the low kinetic energy available in the studied energy range.
 
 
 <div align="center">
@@ -71,6 +67,7 @@ Next, we introduced couplings to the first and third excited states of ¹²C (2+
 ---
 ## Conclusions
 ---
+Figure 2 shows that the São Paulo Potential (SPP) provides a good description of the shape of the angular distribution. Including couplings to excited states does not appear to significantly improve the agreement with the experimental data. Further calculations varying the normalization parameters N<sub>r</sub> and N<sub>i</sub> could lead to a better description of the elastic channel.
 
 
 ## References
